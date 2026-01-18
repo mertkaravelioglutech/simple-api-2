@@ -4,4 +4,4 @@ app = FastAPI()
 
 @app.get("/")
 def root():
-    return {"message": "API-2 running"}
+    return {"message": " simple API-2 running"}
